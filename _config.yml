@@ -70,6 +70,7 @@ social:
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
     - "https://scholar.google.com/citations?user=0jB6ICsAAAAJ&hl=en"
+    - "https://orcid.org/0000-0001-9506-424X"
     - "https://github.com/EricVerbeke"
     - "https://twitter.com/eric_verbeke"
 
@@ -107,7 +108,7 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : #"http://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0000-0001-9506-424X"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
