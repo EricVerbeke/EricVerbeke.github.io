@@ -6,3 +6,5 @@ Gemfile.lock
 .jekyll-cache/
 .jekyll-metadata
 .DS_Store
+Gemfile.local
+Gemfile.local.lock

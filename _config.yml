@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Eric Verbeke"
 title_separator          : "-"
 name                     : &name "Eric Verbeke"
-description              : &description
+description              : &description "Eric Verbeke is a researcher in applied mathematics, working on the mathematics of data science and signal processing with applications to cryo-EM and systems biology."
 url                      : https://EricVerbeke.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "EricVerbeke/EricVerbeke.github.io"
@@ -62,13 +62,16 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "summary_figure.png" # image in /images/ shown when a link to the site is shared
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://scholar.google.com/citations?user=0jB6ICsAAAAJ&hl=en"
+    - "https://github.com/EricVerbeke"
+    - "https://twitter.com/eric_verbeke"
 
 
 # Analytics
@@ -81,6 +84,7 @@ analytics:
 # Site Author
 author:
   name             : "Eric Verbeke"
+  pub_name         : "EJ Verbeke" # your name as written in author lists; bolded on the Publications page
   avatar           : "profile.jpg"
   bio              : "Applied Math, Cryo-EM, Systems Biology"
   location         : 
@@ -135,6 +139,10 @@ exclude:
   - Gruntfile.js
   - LICENSE
   - README
+  - README.md
+  - scripts
+  - Gemfile.local
+  - Gemfile.local.lock
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
