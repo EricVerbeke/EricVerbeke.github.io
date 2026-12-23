@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <clipPath id="r"><rect width="64" height="64" rx="12"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="64" height="64" fill="#212121"/>
+    <rect y="55" width="64" height="9" fill="#6de8e6"/>
+    <text x="32" y="41" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">EV</text>
+  </g>
+</svg>

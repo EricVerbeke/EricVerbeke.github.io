@@ -1,4 +1,5 @@
-/* Light/dark theme toggle and the contact email link.
+/* Site scripts: light/dark theme toggle, the contact email link, and opening
+   external links in a new tab.
    The theme itself is applied before first paint by the inline script in
    _includes/head.html; this file handles the toggle button and saving the
    visitor's choice. Colors for both themes are in _sass/_theme.scss. */
@@ -60,5 +61,17 @@
     var user = link.getAttribute('data-user');
     var domain = link.getAttribute('data-domain');
     if (user && domain) { link.setAttribute('href', 'mailto:' + user + '@' + domain); }
+  }
+
+  /* Links to other websites open in a new tab. Links within this site,
+     including the CV, open in the same tab. */
+  var allLinks = document.querySelectorAll('a[href]');
+  for (var k = 0; k < allLinks.length; k++) {
+    var a = allLinks[k];
+    var isWeb = a.protocol === 'http:' || a.protocol === 'https:';
+    if (isWeb && a.hostname && a.hostname !== window.location.hostname) {
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+    }
   }
 })();

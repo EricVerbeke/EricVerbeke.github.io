@@ -2,7 +2,8 @@
    PUBLICATIONS GRID
    ==========================================================================
    One card per entry in _data/publications.yml, rendered by
-   _includes/publication-card.html.
+   _includes/publication-card.html. Used on the Publications page (grouped
+   under year headings) and on the homepage (the four newest papers).
 */
 
 .pub-grid {
@@ -11,6 +12,41 @@
   grid-gap: 1.5em;
   gap: 1.5em;
   margin: 1.5em 0 0;
+
+  /* phones: two cards per row */
+  @include breakpoint(max-width $small) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-gap: 0.75em;
+    gap: 0.75em;
+  }
+}
+
+/* Year heading: a full-width row of the grid */
+.pub-grid .pub-grid__year {
+  grid-column: 1 / -1;
+  margin: 0.75em 0 0;
+  padding-bottom: 0.3em;
+  font-size: $type-size-4;
+  border-bottom: 1px solid var(--accent);
+
+  &:first-child {
+    margin-top: 0;
+  }
+}
+
+/* Homepage row of recent papers: four across on desktop, two by two below */
+.pub-grid--recent {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 1em;
+
+  @include breakpoint($large) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.pub-grid__more {
+  margin: 1em 0 0;
+  font-size: $type-size-6;
 }
 
 .pub-card {
@@ -29,61 +65,109 @@
   &:hover {
     box-shadow: 0 4px 14px var(--shadow);
   }
-}
 
-/* Image box with the proportions of a printed page (8.5 x 11). The image is
-   fitted inside it whole, on white, so a first-page scan fills the box and a
-   wide figure sits centered. */
-.pub-card__image {
-  display: block;
-  position: relative;
-  padding-top: 129.4%;
-  background: #fff;
-  border-bottom: 1px solid var(--border);
+  /* Image box with the proportions of a printed page (8.5 x 11). The image is
+     fitted inside it whole, on white, so a first-page scan fills the box and
+     a wide figure sits centered. */
+  .pub-card__image {
+    display: block;
+    position: relative;
+    padding-top: 129.4%;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
 
-  img {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    box-shadow: none !important;
-  }
-}
-
-.pub-card__body {
-  padding: 0.9em 1em 1em;
-}
-
-.pub-card__title {
-  margin: 0 0 0.5em;
-  font-size: 0.95em;
-  line-height: 1.3;
-
-  a {
-    color: var(--text);
-    text-decoration: none;
-
-    &:hover {
-      color: var(--link);
-      text-decoration: underline;
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      box-shadow: none !important;
     }
   }
-}
 
-.pub-card__authors {
-  margin: 0 0 0.4em;
-  color: var(--text-muted);
-  font-size: 0.78em;
-  line-height: 1.45;
-
-  strong {
-    color: var(--text);
+  .pub-card__body {
+    padding: 0.9em 1em 1em;
   }
-}
 
-.pub-card__venue {
-  margin: 0;
-  font-size: 0.8em;
+  .pub-card__title {
+    margin: 0 0 0.5em;
+    padding: 0;
+    font-size: 0.95em;
+    line-height: 1.3;
+    border: 0;
+
+    a {
+      color: var(--text);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--link);
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .pub-card__authors {
+    margin: 0 0 0.4em;
+    color: var(--text-muted);
+    font-size: 0.78em;
+    line-height: 1.45;
+
+    strong {
+      color: var(--text);
+    }
+  }
+
+  .pub-card__venue {
+    margin: 0;
+    font-size: 0.8em;
+  }
+
+  /* optional PDF / Preprint / Code buttons */
+  .pub-card__links {
+    margin: 0.7em 0 0;
+    font-size: 0.72em;
+
+    a {
+      display: inline-block;
+      margin: 0 0.4em 0.3em 0;
+      padding: 0.15em 0.7em;
+      color: var(--link);
+      font-family: $sans-serif;
+      font-weight: bold;
+      text-decoration: none;
+      border: 1px solid var(--link);
+      border-radius: 1em;
+
+      &:hover {
+        color: var(--bg);
+        background: var(--link);
+      }
+    }
+  }
+
+  /* phones: smaller text, and long author lists are cut off after four lines */
+  @include breakpoint(max-width $small) {
+    .pub-card__body {
+      padding: 0.6em 0.65em 0.7em;
+    }
+
+    .pub-card__title {
+      font-size: 0.8em;
+    }
+
+    .pub-card__authors {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 4;
+      overflow: hidden;
+      font-size: 0.68em;
+    }
+
+    .pub-card__venue {
+      font-size: 0.7em;
+    }
+  }
 }

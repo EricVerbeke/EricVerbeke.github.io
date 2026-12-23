@@ -1,0 +1,8 @@
+{% comment %}
+  The newest papers (the first four entries of _data/publications.yml) as a
+  row of cards, with a link to the full list. Used on the homepage.
+{% endcomment %}
+<div class="pub-grid pub-grid--recent">
+{% for pub in site.data.publications limit: 4 %}{% include publication-card.html pub=pub %}{% endfor %}
+</div>
+<p class="pub-grid__more"><a href="{{ site.baseurl }}/publications/">All publications</a></p>

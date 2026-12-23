@@ -10,6 +10,14 @@
 #   image    file inside the images/ folder. For a first-page image, run
 #            scripts/pub_thumb.sh on the PDF; it saves to images/publications/.
 #
+# Optional extra lines, each adding a small button to the paper's card:
+#   pdf: "https://..."        link to a PDF (or "/files/name.pdf" for a file in files/)
+#   preprint: "https://..."   link to the arXiv or bioRxiv version
+#   code: "https://..."       link to the code repository
+#
+# Papers are grouped under year headings on the Publications page, and the
+# first four entries also appear on the homepage as "Recent Publications".
+#
 # Keep the quotes around each value.
 
 - title: "Terminally differentiated CX3CR1+ natural killer cells drive coronary arteritis through an NFAT–T-bet axis"

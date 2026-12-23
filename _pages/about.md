@@ -27,11 +27,14 @@ Prior to joining PACM, I obtained a B.S. in Chemical and Biological Engineering 
 - Computational imaging / Cryo-EM
 - Systems biology / Single cell RNA-sequencing
 
-<!-- <br/> -->
+### Recent Publications
+---
 
-If you are interested in collaborating or have questions about my research, please feel free to contact me
+{% include recent-publications.html %}
 
 ### Contact
 ---
+
+If you are interested in collaborating or have questions about my research, please feel free to contact me
 
 <a class="email-link" data-user="ericverbeke73" data-domain="gmail.com">ericverbeke73[at]gmail.com</a>

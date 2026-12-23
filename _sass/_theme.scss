@@ -45,6 +45,17 @@ html[data-theme="dark"] {
 
 
 /*
+   Top bar: stays at the top of the window while scrolling
+   ========================================================================== */
+
+.masthead {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+}
+
+
+/*
    Theme toggle button (top bar)
    ========================================================================== */
 

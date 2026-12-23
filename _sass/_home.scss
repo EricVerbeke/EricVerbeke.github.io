@@ -3,9 +3,8 @@
    ========================================================================== */
 
 /*
-   Pages without the author sidebar use the full container width.
-   Running text is capped at a readable line length; pages that set
-   "wide: true" in their front matter (the publications grid) are not.
+   Pages without the author sidebar use the full container width, the same
+   width as the top bar.
    ========================================================================== */
 
 #main.no-sidebar {
@@ -17,16 +16,6 @@
     margin-right: 0;
     padding-left: 0;
     padding-right: 0;
-  }
-
-  .profile-header,
-  .page__inner-wrap,
-  .archive {
-    max-width: 46rem;
-  }
-
-  .archive--wide {
-    max-width: none;
   }
 }
 
@@ -109,6 +98,14 @@
       text-decoration: underline;
     }
   }
+}
+
+/* inline SVG icons (the X logo), sized like the icon-font icons beside them */
+.profile-links__svg {
+  display: inline-block;
+  width: 1.25em;
+  height: 0.9em;
+  vertical-align: -0.05em;
 }
 
 .profile-header .profile-links {

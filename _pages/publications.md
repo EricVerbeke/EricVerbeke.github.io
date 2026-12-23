@@ -2,11 +2,11 @@
 layout: archive
 title: "Publications"
 permalink: /publications/
-wide: true
 ---
 
 Link to my [Google Scholar](https://scholar.google.com/citations?user=0jB6ICsAAAAJ&hl=en) page
 
+{% assign pubs_by_year = site.data.publications | group_by: "year" %}
 <div class="pub-grid">
-{% for pub in site.data.publications %}{% include publication-card.html pub=pub %}{% endfor %}
+{% for group in pubs_by_year %}<h2 class="pub-grid__year">{% if group.name == "" or group.name == nil %}In press{% else %}{{ group.name }}{% endif %}</h2>{% for pub in group.items %}{% include publication-card.html pub=pub %}{% endfor %}{% endfor %}
 </div>

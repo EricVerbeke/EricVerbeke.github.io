@@ -1,7 +1,9 @@
 {% comment %}
-  One card in the publications grid. Called from _pages/publications.md with
-  pub=<an entry of _data/publications.yml>.
+  One card in a publications grid. Called with pub=<an entry of
+  _data/publications.yml> from _pages/publications.md and
+  _includes/recent-publications.html.
   The site owner's name (author.pub_name in _config.yml) is bolded automatically.
+  The optional pdf, preprint and code fields each add a small link button.
 {% endcomment %}
 {% assign pub = include.pub %}
 {% capture own_name %}<strong>{{ site.author.pub_name }}</strong>{% endcapture %}
@@ -12,8 +14,15 @@
     </a>
   {% endif %}
   <div class="pub-card__body">
-    <h2 class="pub-card__title"><a href="{{ pub.url }}">{{ pub.title | escape }}</a></h2>
+    <h3 class="pub-card__title"><a href="{{ pub.url }}">{{ pub.title | escape }}</a></h3>
     <p class="pub-card__authors">{{ pub.authors | escape | replace: site.author.pub_name, own_name }}</p>
     <p class="pub-card__venue"><em>{{ pub.venue | escape }}</em>{% if pub.year %}, {{ pub.year }}{% endif %}</p>
+    {% if pub.pdf or pub.preprint or pub.code %}
+      <p class="pub-card__links">
+        {% if pub.pdf %}<a href="{% unless pub.pdf contains "://" %}{{ site.baseurl }}{% endunless %}{{ pub.pdf }}">PDF</a>{% endif %}
+        {% if pub.preprint %}<a href="{{ pub.preprint }}">Preprint</a>{% endif %}
+        {% if pub.code %}<a href="{{ pub.code }}">Code</a>{% endif %}
+      </p>
+    {% endif %}
   </div>
 </article>

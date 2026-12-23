@@ -20,8 +20,18 @@ All of the edits below can be made in GitHub's web editor or in a local copy.
      image: "publications/short_name.jpg"
    ```
 
-   "EJ Verbeke" is bolded automatically. `year` can be left empty.
+   "EJ Verbeke" is bolded automatically. `year` can be left empty; the paper is then listed under "In press".
 3. Add the image named in `image:` to the `images/` folder (see next section).
+
+Papers are grouped under year headings, and the first four entries in the file also appear on the homepage under "Recent Publications".
+
+To add link buttons to a paper's card, add any of these optional lines to its entry:
+
+```yaml
+     pdf: "https://..."        # or "/files/name.pdf" for a file in files/
+     preprint: "https://..."
+     code: "https://..."
+```
 
 ### Make a first-page image for a paper
 
@@ -66,7 +76,11 @@ Edit [`_pages/about.md`](_pages/about.md).
 
 ### Change the photo, tagline, or profile links
 
-Edit the `author:` section of [`_config.yml`](_config.yml). The photo is `images/profile.jpg`. A profile link (Google Scholar, ORCID, GitHub, Twitter, LinkedIn) is shown when its value is filled in. The same links appear in the footer of every page.
+Edit the `author:` section of [`_config.yml`](_config.yml). The photo is `images/profile.jpg`. A profile link (Google Scholar, ORCID, GitHub, X, LinkedIn) is shown when its value is filled in; the X handle goes in the `twitter:` setting. The same links appear in the footer of every page.
+
+### Change the browser-tab icon
+
+Replace `images/favicon.svg`, `images/favicon-32.png` (32 x 32) and `images/apple-touch-icon.png` (180 x 180), keeping the file names.
 
 ### Change colors
 
