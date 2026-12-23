@@ -3,9 +3,9 @@
    ========================================================================== */
 
 .masthead {
-  background-color: $masthead-color;
+  background-color: var(--masthead-bg);
   position: relative;
-  border-bottom: 8px solid $border-color;
+  border-bottom: 8px solid var(--accent);
   -webkit-animation: intro 0.3s both;
           animation: intro 0.3s both;
   -webkit-animation-delay: 0.15s;

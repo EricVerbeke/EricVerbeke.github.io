@@ -12,10 +12,13 @@ layout: default
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main">
+{% assign has_sidebar = false %}
+{% if page.author_profile or layout.author_profile or page.sidebar %}{% assign has_sidebar = true %}{% endif %}
+
+<div id="main"{% unless has_sidebar %} class="no-sidebar"{% endunless %} role="main">
   {% include sidebar.html %}
 
-  <div class="archive">
+  <div class="archive{% if page.wide %} archive--wide{% endif %}">
     {% unless page.header.overlay_color or page.header.overlay_image %}
       <h1 class="page__title">{{ page.title }}</h1>
     {% endunless %}

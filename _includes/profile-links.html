@@ -1,0 +1,12 @@
+{% comment %}
+  Profile links, shown in the homepage header and in the footer of every page.
+  Each link appears only if its value is set under "author:" in _config.yml.
+{% endcomment %}
+{% assign author = site.author %}
+<ul class="profile-links">
+  {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>{% endif %}
+  {% if author.orcid %}<li><a href="{{ author.orcid }}"><i class="ai ai-orcid ai-fw" aria-hidden="true"></i> ORCID</a></li>{% endif %}
+  {% if author.github %}<li><a href="https://github.com/{{ author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>{% endif %}
+  {% if author.twitter %}<li><a href="https://twitter.com/{{ author.twitter }}"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i> Twitter</a></li>{% endif %}
+  {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>{% endif %}
+</ul>

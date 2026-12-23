@@ -14,7 +14,10 @@ layout: default
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main">
+{% assign has_sidebar = false %}
+{% if page.author_profile or layout.author_profile or page.sidebar %}{% assign has_sidebar = true %}{% endif %}
+
+<div id="main"{% unless has_sidebar %} class="no-sidebar"{% endunless %} role="main">
   {% include sidebar.html %}
 
   <article class="page" itemscope itemtype="http://schema.org/CreativeWork">

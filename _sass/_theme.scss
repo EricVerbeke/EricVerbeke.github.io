@@ -1,0 +1,138 @@
+/* ==========================================================================
+   THEME COLORS (light and dark)
+   ==========================================================================
+
+   The site's colors are set here. To change a color, edit its value below:
+   the first block is the light theme, the second is the dark theme.
+
+   The dark theme is active when <html> has data-theme="dark". That attribute
+   is set by the small script in _includes/head.html (first paint) and by
+   assets/js/theme.js (the toggle button in the top bar).
+*/
+
+:root {
+  color-scheme: light;
+  --bg: #ffffff;            /* page background */
+  --surface: #f5f7f8;       /* cards and the footer */
+  --text: #494e52;          /* body text */
+  --text-muted: #5f676d;    /* secondary text: author lists, footer */
+  --border: #dfe3e6;        /* neutral lines and card outlines */
+  --accent: #6de8e6;        /* teal rules under the top bar and headings */
+  --link: #1a7591;
+  --link-hover: #125468;
+  --masthead-bg: #212121;   /* top bar */
+  --shadow: rgba(0, 0, 0, 0.14);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #16191c;
+  --surface: #1f2327;
+  --text: #d9dde0;
+  --text-muted: #a3acb3;
+  --border: #343a40;
+  --accent: #4fc9c7;
+  --link: #6cc5df;
+  --link-hover: #a5e0f0;
+  --masthead-bg: #0e1012;
+  --shadow: rgba(0, 0, 0, 0.5);
+}
+
+.page__content a:hover,
+.archive a:hover {
+  color: var(--link-hover);
+}
+
+
+/*
+   Theme toggle button (top bar)
+   ========================================================================== */
+
+.masthead__inner-wrap {
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-align: center;
+          align-items: center;
+}
+
+.masthead__menu {
+  -webkit-box-flex: 1;
+          flex: 1 1 auto;
+  min-width: 0;
+}
+
+.greedy-nav {
+  min-width: 180px;
+}
+
+.theme-toggle {
+  display: none; /* shown only when JavaScript is available, see below */
+  flex: none;
+  margin-left: 0.75em;
+  padding: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  color: $masthead-link-color;
+  background: transparent;
+  border: 1px solid rgba(#fff, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  -webkit-transition: $global-transition;
+  transition: $global-transition;
+
+  svg {
+    display: block;
+    width: 1.1rem;
+    height: 1.1rem;
+  }
+
+  &:hover {
+    color: #fff;
+    border-color: #fff;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.js .theme-toggle {
+  display: -webkit-inline-box;
+  display: inline-flex;
+  -webkit-box-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+          justify-content: center;
+}
+
+/* light theme shows the moon (switch to dark); dark theme shows the sun */
+.theme-toggle__sun {
+  display: none !important;
+}
+
+html[data-theme="dark"] {
+  .theme-toggle__sun {
+    display: block !important;
+  }
+
+  .theme-toggle__moon {
+    display: none !important;
+  }
+}
+
+
+/*
+   Figures in the dark theme
+   ========================================================================== */
+
+/* Figures drawn for a white page keep a white backing in the dark theme.
+   Add class="figure-panel" to an <img> to opt in. */
+.figure-panel {
+  border-radius: $border-radius;
+}
+
+html[data-theme="dark"] .figure-panel {
+  padding: 0.75em;
+  background: #fff;
+}

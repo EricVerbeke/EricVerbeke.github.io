@@ -1,0 +1,89 @@
+/* ==========================================================================
+   PUBLICATIONS GRID
+   ==========================================================================
+   One card per entry in _data/publications.yml, rendered by
+   _includes/publication-card.html.
+*/
+
+.pub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-gap: 1.5em;
+  gap: 1.5em;
+  margin: 1.5em 0 0;
+}
+
+.pub-card {
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+          flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  -webkit-transition: box-shadow 0.2s ease-in-out;
+  transition: box-shadow 0.2s ease-in-out;
+
+  &:hover {
+    box-shadow: 0 4px 14px var(--shadow);
+  }
+}
+
+/* Image box with the proportions of a printed page (8.5 x 11). The image is
+   fitted inside it whole, on white, so a first-page scan fills the box and a
+   wide figure sits centered. */
+.pub-card__image {
+  display: block;
+  position: relative;
+  padding-top: 129.4%;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+
+  img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    box-shadow: none !important;
+  }
+}
+
+.pub-card__body {
+  padding: 0.9em 1em 1em;
+}
+
+.pub-card__title {
+  margin: 0 0 0.5em;
+  font-size: 0.95em;
+  line-height: 1.3;
+
+  a {
+    color: var(--text);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--link);
+      text-decoration: underline;
+    }
+  }
+}
+
+.pub-card__authors {
+  margin: 0 0 0.4em;
+  color: var(--text-muted);
+  font-size: 0.78em;
+  line-height: 1.45;
+
+  strong {
+    color: var(--text);
+  }
+}
+
+.pub-card__venue {
+  margin: 0;
+  font-size: 0.8em;
+}

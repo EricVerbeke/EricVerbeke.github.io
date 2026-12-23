@@ -1,0 +1,14 @@
+{% include base_path %}
+{% assign author = site.author %}
+<header class="profile-header" itemscope itemtype="http://schema.org/Person">
+  {% if author.avatar %}
+    <img class="profile-header__photo" itemprop="image" width="160" height="160"
+         src="{% if author.avatar contains "://" %}{{ author.avatar }}{% else %}{{ author.avatar | prepend: "/images/" | prepend: base_path }}{% endif %}"
+         alt="Portrait of {{ author.name }}">
+  {% endif %}
+  <div class="profile-header__text">
+    <h1 class="profile-header__name" itemprop="name">{{ author.name }}</h1>
+    {% if author.bio %}<p class="profile-header__bio" itemprop="description">{{ author.bio }}</p>{% endif %}
+    {% include profile-links.html %}
+  </div>
+</header>

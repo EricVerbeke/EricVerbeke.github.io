@@ -175,7 +175,7 @@
 .greedy-nav {
   position: relative;
   min-width: 250px;
-  background: $masthead-color;
+  background: var(--masthead-bg);
 
   a {
     display: block;
@@ -255,9 +255,9 @@
     right: 0;
     margin-top: 15px;
     padding: 5px;
-    border: 1px solid $border-color;
+    border: 1px solid var(--accent);
     border-radius: $border-radius;
-    background: #fff;
+    background: var(--masthead-bg);
     box-shadow: 0 0 10px rgba(#000, 0.25);
 
     a {
@@ -266,8 +266,8 @@
       font-size: $type-size-5;
 
       &:hover {
-        color: $masthead-link-color-hover;
-        background: mix(#fff, $primary-color, 75%);
+        color: #fff;
+        background: rgba(#fff, 0.12);
       }
     }
 
@@ -279,7 +279,7 @@
       width: 0;
       border-style: solid;
       border-width: 0 10px 10px;
-      border-color: $border-color transparent;
+      border-color: var(--accent) transparent;
       display: block;
       z-index: 0;
     }
@@ -292,14 +292,14 @@
       width: 0;
       border-style: solid;
       border-width: 0 10px 10px;
-      border-color: #fff transparent;
+      border-color: var(--masthead-bg) transparent;
       display: block;
       z-index: 1;
     }
 
     li {
       display: block;
-      border-bottom: 1px solid $border-color;
+      border-bottom: 1px solid rgba(#fff, 0.15);
 
       &:last-child {
         border-bottom: none;

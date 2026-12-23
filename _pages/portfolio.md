@@ -2,7 +2,6 @@
 layout: archive
 title: "Portfolio"
 permalink: /portfolio/
-author_profile: true
 
 ---
 
@@ -23,6 +22,4 @@ change portfolio.html to md
 Software for separating multiple distinct structures in single particle cryoEM data  
 [SLICEM on GitHub](https://github.com/marcottelab/SLICEM)
 
-<img src="../media/Intro.gif" align=left width="800"/>
-
-<br clear="left"/>
+<img src="{{ site.baseurl }}/media/Intro.gif" width="800" loading="lazy" alt="Animated introduction to SLICEM">

@@ -1,0 +1,20 @@
+---
+layout: default
+---
+
+{% comment %}
+  Homepage layout: the profile header (photo, name, tagline, links) across the
+  top, then the page content below it. Only the homepage uses this layout.
+{% endcomment %}
+
+<div id="main" class="no-sidebar" role="main">
+  {% include profile-header.html %}
+
+  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+    <div class="page__inner-wrap">
+      <section class="page__content" itemprop="text">
+        {{ content }}
+      </section>
+    </div>
+  </article>
+</div>

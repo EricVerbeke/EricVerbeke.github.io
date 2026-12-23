@@ -1,13 +1,10 @@
 ---
 permalink: /
 title: "About"
-excerpt: "About me"
-author_profile: true
+layout: home
 redirect_from: 
   - /about/
   - /about.html
----
-
 ---
 
 I am currently a Global Science Scholar supported by the Chan Zuckerberg Biohub Network (CZ Biohub Network) and the Stellar Science Foundation [(SS-F)](https://ss-f.org/en/homepage-en/), and am hosted by [Dr. Nozomu Yachie](https://yachie-lab.org/?lang=EN) at The University of Osaka.
@@ -20,7 +17,7 @@ Prior to joining PACM, I obtained a B.S. in Chemical and Biological Engineering 
 
 <!-- <br/> -->
 
-<img src="../images/summary_figure.png" align=center width="1300">  
+<img class="figure-panel" src="{{ site.baseurl }}/images/summary_figure.png" width="2342" height="804" loading="lazy" alt="Overview of my research: a mathematical toolbox (optimal transport, spectral methods, geometric methods, statistical learning, scalable algorithms) applied to biology (computational imaging, multi-omics system approaches, molecular heterogeneity)">
 
 
 ### Research Interests
@@ -37,4 +34,4 @@ If you are interested in collaborating or have questions about my research, plea
 ### Contact
 ---
 
-ericverbeke73[at]gmail.com
+<a class="email-link" data-user="ericverbeke73" data-domain="gmail.com">ericverbeke73[at]gmail.com</a>

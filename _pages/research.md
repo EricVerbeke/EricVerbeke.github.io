@@ -2,7 +2,6 @@
 layout: archive
 title: "Research"
 permalink: /research/
-author_profile: true 
 
 ---
 
@@ -24,4 +23,4 @@ My current research interests are at the interface of proteomics, single particl
 
 <br/>
 
-<img src="../images/shotgun_em_rbc_gallery_2.png" align=center width="800">  
+<img class="figure-panel" src="{{ site.baseurl }}/images/shotgun_em_rbc_gallery_2.png" width="800" loading="lazy" alt="Gallery of protein complex structures from red blood cell extract, determined by shotgun electron microscopy">  
