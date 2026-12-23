@@ -12,86 +12,100 @@
 #
 # Keep the quotes around each value.
 
-- title: "Fast alignment of heterogeneous images in sliced Wasserstein distance"
+- title: "Terminally differentiated CX3CR1+ natural killer cells drive coronary arteritis through an NFAT–T-bet axis"
+  authors: "M Fujita*, H Satooka*, S Hoshino, S Matsumoto, EJ Verbeke, K Kondo, Y Agata, M Ema, Y Maruo, T Hirata"
+  venue: "bioRxiv"
+  year: 2026
+  url: "https://doi.org/10.64898/2026.11.20.767965"
+  image: "publications/biorxiv_2026.jpg"
+
+- title: "Fast rigid rotational alignment of voxelized 3-D density maps in sliced Wasserstein distance"
+  authors: "O Mickelin, Y Shi, A Singer, EJ Verbeke"
+  venue: "arXiv"
+  year: 2026
+  url: "https://arxiv.org/abs/2610.39214"
+  image: "publications/arxiv_2026.jpg"
+
+- title: "Fast rigid alignment of heterogeneous images in sliced Wasserstein distance"
   authors: "Y Shi, A Singer, EJ Verbeke"
   venue: "SIAM Journal on Imaging Sciences"
   year: 2026
   url: "https://doi.org/10.1137/25M1742916"
-  image: "ot_align.png"
+  image: "publications/siam_2026.jpg"
 
 - title: "Algebraic constraints and algorithms for common lines in cryo-EM"
   authors: "T Muller, A Duncan, EJ Verbeke, J Kileel"
   venue: "Biological Imaging"
   year: 2024
   url: "https://doi.org/10.1017/S2633903X24000072"
-  image: "BioIm_2024_fig1.png"
+  image: "publications/bioim_2024_common_lines.jpg"
 
 - title: "Moment-based metrics for molecules computable from cryogenic electron microscopy images"
   authors: "A Zhang, O Mickelin, J Kileel, EJ Verbeke, NF Marshall, M Gilles, A Singer"
   venue: "Biological Imaging"
   year: 2024
   url: "https://doi.org/10.1017/S2633903X24000023"
-  image: "BioIm_2024_fig2.png"
+  image: "publications/bioim_2024_moments.jpg"
 
 - title: "Self Fourier shell correlation: properties and application to cryo-ET"
   authors: "EJ Verbeke, M Gilles, T Bendory, A Singer"
   venue: "Communications Biology"
   year: 2024
   url: "https://doi.org/10.1038/s42003-023-05724-y"
-  image: "comms_bio_2023.png"
+  image: "publications/commsbio_2024.jpg"
 
 - title: "The Protein organization of a red blood cell"
   authors: "W Sae-Lee, CL McCafferty, EJ Verbeke, PC Havugimana, O Papoulas, CD McWhite, JR Houser, K Vanuytsel, GJ Murphy, K Drew, A Emili, DW Taylor, EM Marcotte"
   venue: "Cell Reports"
   year: 2022
   url: "https://doi.org/10.1016/j.celrep.2022.111103"
-  image: "cell_rep_2022.jpg"
+  image: "publications/cellrep_2022.jpg"
 
 - title: "Cross-seeding controls Aβ fibril populations and resulting functions"
   authors: "MJ Lucas, HS Pan, EJ Verbeke, G Partipilo, EC Helfman, L Kann, BK Keitz, DW Taylor, LJ Webb"
   venue: "Journal of Physical Chemistry B"
   year: 2022
   url: "https://pubs.acs.org/doi/full/10.1021/acs.jpcb.1c09995"
-  image: "jpcb_2022.jpeg"
+  image: "publications/jpcb_2022.jpg"
 
 - title: "Structural biology in the multi-omics era"
   authors: "CL McCafferty, EJ Verbeke, EM Marcotte, DW Taylor"
   venue: "Journal of Chemical Information and Modeling"
   year: 2020
   url: "https://pubs.acs.org/doi/abs/10.1021/acs.jcim.9b01164"
-  image: "JCIM_2020_abstract.jpeg"
+  image: "publications/jcim_2020.jpg"
 
 - title: "Functionalized mesoporous silicas direct structural polymorphism of amyloid-β fibrils"
   authors: "MJ Lucas*, H Pan*, EJ Verbeke*, LJ Webb, DW Taylor, BK Keitz"
   venue: "Langmuir"
   year: 2020
   url: "https://pubs.acs.org/doi/abs/10.1021/acs.langmuir.0c00827"
-  image: "Langmuir_2020_abstract.png"
+  image: "publications/langmuir_2020.jpg"
 
 - title: "Separating distinct structures of multiple macromolecular assemblies from cryo-EM projections"
   authors: "EJ Verbeke, Y Zhou, AP Horton, AL Mallam, DW Taylor, EM Marcotte"
   venue: "Journal of Structural Biology"
   year: 2020
   url: "https://doi.org/10.1016/j.jsb.2019.107416"
-  image: "JSB_2020_abstract.png"
+  image: "publications/jsb_2020.jpg"
 
 - title: "Electron microscopy snapshots of single particles from single cells"
   authors: "X Yi*, EJ Verbeke*, Y Chang*, DJ Dickinson, DW Taylor"
   venue: "Journal of Biological Chemistry"
   year: 2019
   url: "https://www.jbc.org/content/294/5/1602.short"
-  image: "JBC_2019_fig2.png"
+  image: "publications/jbc_2019.jpg"
 
 - title: "Classification of single particles from human cell extract reveals distinct structures"
   authors: "EJ Verbeke, AL Mallam, K Drew, EM Marcotte, DW Taylor"
   venue: "Cell Reports"
   year: 2018
   url: "https://doi.org/10.1016/j.celrep.2018.06.022"
-  image: "CellRep_2018_Fig1.png"
+  image: "publications/cellrep_2018.jpg"
 
 - title: "Molecular determinants of tubulin’s C-terminal tail conformational ensemble"
   authors: "KP Wall, M Pagratis, G Armstrong, JL Balsbaugh, EJ Verbeke, CG Pearson, LE Hough"
   venue: "ACS Chemical Biology"
   year: 2016
   url: "https://doi.org/10.1021/acschembio.6b00507"
-  image: "ACS_2016_abstract.gif"
+  image: "publications/acschembio_2016.jpg"
