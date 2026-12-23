@@ -1,0 +1,19 @@
+{% comment %}
+  One card in the publications grid. Called from _pages/publications.md with
+  pub=<an entry of _data/publications.yml>.
+  The site owner's name (author.pub_name in _config.yml) is bolded automatically.
+{% endcomment %}
+{% assign pub = include.pub %}
+{% capture own_name %}<strong>{{ site.author.pub_name }}</strong>{% endcapture %}
+<article class="pub-card">
+  {% if pub.image %}
+    <a class="pub-card__image" href="{{ pub.url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ site.baseurl }}/images/{{ pub.image }}" alt="" loading="lazy">
+    </a>
+  {% endif %}
+  <div class="pub-card__body">
+    <h2 class="pub-card__title"><a href="{{ pub.url }}">{{ pub.title | escape }}</a></h2>
+    <p class="pub-card__authors">{{ pub.authors | escape | replace: site.author.pub_name, own_name }}</p>
+    <p class="pub-card__venue"><em>{{ pub.venue | escape }}</em>{% if pub.year %}, {{ pub.year }}{% endif %}</p>
+  </div>
+</article>

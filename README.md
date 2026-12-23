@@ -1,31 +1,105 @@
-A Github Pages template for academic websites. This was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License. See LICENSE.md.
+# Eric Verbeke's website
 
-I think I've got things running smoothly and fixed some major bugs, but feel free to file issues or make pull requests if you want to improve the generic template / theme.
+Source for <https://ericverbeke.github.io>. It is a [Jekyll](https://jekyllrb.com) site built by GitHub Pages: every push to the `master` branch is published automatically, usually within a minute or two.
 
-### Note: if you are using this repo and now get a notification about a security vulnerability, delete the Gemfile.lock file. 
+All of the edits below can be made in GitHub's web editor or in a local copy.
 
-# Instructions
+## Common updates
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this repository](https://github.com/academicpages/academicpages.github.io) by clicking the "fork" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+### Add a publication
 
-See more info at https://academicpages.github.io/
+1. Open [`_data/publications.yml`](_data/publications.yml).
+2. Copy an existing entry to the top of the list (the page shows papers in file order, newest first) and edit it:
 
-## To run locally (not on GitHub Pages, to serve on your own computer)
+   ```yaml
+   - title: "Title of the paper"
+     authors: "A Author, EJ Verbeke, B Author"
+     venue: "Journal Name"
+     year: 2026
+     url: "https://doi.org/..."
+     image: "publications/short_name.jpg"
+   ```
 
-1. Clone the repository and made updates as detailed above
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
-1. Run `bundle clean` to clean up the directory (no need to run `--force`)
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `bundle exec jekyll liveserve` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+   "EJ Verbeke" is bolded automatically. `year` can be left empty.
+3. Add the image named in `image:` to the `images/` folder (see next section).
 
-# Changelog -- bugfixes and enhancements
+### Make a first-page image for a paper
 
-There is one logistical issue with a ready-to-fork template theme like academic pages that makes it a little tricky to get bug fixes and updates to the core theme. If you fork this repository, customize it, then pull again, you'll probably get merge conflicts. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch. 
+On a Mac, from the repository folder:
 
-To support this, all changes to the underlying code appear as a closed issue with the tag 'code change' -- get the list [here](https://github.com/academicpages/academicpages.github.io/issues?q=is%3Aclosed%20is%3Aissue%20label%3A%22code%20change%22%20). Each issue thread includes a comment linking to the single commit or a diff across multiple commits, so those with forked repositories can easily identify what they need to patch.
+```
+scripts/pub_thumb.sh path/to/paper.pdf short_name
+```
+
+This saves the first page as `images/publications/short_name.jpg`. The PDF itself is not added to the site. Any other image works too: put it in `images/` and give its file name in `image:`.
+
+### Add a new tab (page)
+
+1. Create a file in `_pages/`, for example `_pages/talks.md`:
+
+   ```markdown
+   ---
+   layout: archive
+   title: "Talks"
+   permalink: /talks/
+   ---
+
+   Page text goes here, written in Markdown.
+   ```
+
+2. Add it to the top bar in [`_data/navigation.yml`](_data/navigation.yml):
+
+   ```yaml
+     - title: "Talks"
+       url: /talks/
+   ```
+
+Tabs appear in the order they are listed. To hide a tab without deleting its page, put `#` in front of its two lines. The Research (`/research/`) and Portfolio (`/portfolio/`) pages are currently hidden this way.
+
+### Update the CV
+
+Replace `files/Verbeke_CV.pdf` with the new PDF, keeping the same file name. The "CV" tab links straight to that file.
+
+### Change the homepage text
+
+Edit [`_pages/about.md`](_pages/about.md).
+
+### Change the photo, tagline, or profile links
+
+Edit the `author:` section of [`_config.yml`](_config.yml). The photo is `images/profile.jpg`. A profile link (Google Scholar, ORCID, GitHub, Twitter, LinkedIn) is shown when its value is filled in. The same links appear in the footer of every page.
+
+### Change colors
+
+All theme colors are at the top of [`_sass/_theme.scss`](_sass/_theme.scss): one block for the light theme, one for the dark theme.
+
+### Use math on a page
+
+Add `mathjax: true` to the page's front matter (the block between the `---` lines at the top of the file).
+
+## Where things are
+
+| Path | What it holds |
+|---|---|
+| `_config.yml` | Site title, description, author details |
+| `_data/navigation.yml` | Tabs in the top bar |
+| `_data/publications.yml` | Publication list |
+| `_pages/` | One file per page |
+| `images/`, `files/`, `media/` | Images, downloadable files, animations |
+| `_includes/`, `_layouts/` | HTML templates |
+| `_sass/`, `assets/` | Styles, scripts, fonts |
+| `scripts/` | Helper scripts (not published) |
+
+## Preview locally
+
+With Ruby and Bundler installed:
+
+```
+bundle install
+bundle exec jekyll serve --config _config.yml,_config.dev.yml
+```
+
+Then open <http://localhost:4000>. Restart the server after editing `_config.yml`.
+
+## Credits
+
+Built on the [academicpages](https://github.com/academicpages/academicpages.github.io) template by Stuart Geiger, a fork of the [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) Jekyll theme, © 2016 Michael Rose, released under the MIT License (see `LICENSE`).

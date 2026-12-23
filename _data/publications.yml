@@ -1,0 +1,97 @@
+# Publications shown on the Publications page, newest first.
+# The order in this file is the order on the page.
+#
+# To add a paper, copy an entry to the top of the list and edit it:
+#   title    paper title
+#   authors  author list as it should appear; "EJ Verbeke" is bolded automatically
+#   venue    journal or conference name
+#   year     publication year (leave empty if not yet assigned)
+#   url      link to the paper (DOI link preferred)
+#   image    file inside the images/ folder. For a first-page image, run
+#            scripts/pub_thumb.sh on the PDF; it saves to images/publications/.
+#
+# Keep the quotes around each value.
+
+- title: "Fast alignment of heterogeneous images in sliced Wasserstein distance"
+  authors: "Y Shi, A Singer, EJ Verbeke"
+  venue: "SIAM Journal on Imaging Sciences"
+  year: 
+  url: "https://doi.org/10.1137/25M1742916"
+  image: "ot_align.png"
+
+- title: "Algebraic constraints and algorithms for common lines in cryo-EM"
+  authors: "T Muller, A Duncan, EJ Verbeke, J Kileel"
+  venue: "Biological Imaging"
+  year: 2024
+  url: "https://doi.org/10.1017/S2633903X24000072"
+  image: "BioIm_2024_fig1.png"
+
+- title: "Moment-based metrics for molecules computable from cryogenic electron microscopy images"
+  authors: "A Zhang, O Mickelin, J Kileel, EJ Verbeke, NF Marshall, M Gilles, A Singer"
+  venue: "Biological Imaging"
+  year: 2024
+  url: "https://doi.org/10.1017/S2633903X24000023"
+  image: "BioIm_2024_fig2.png"
+
+- title: "Self Fourier shell correlation: properties and application to cryo-ET"
+  authors: "EJ Verbeke, M Gilles, T Bendory, A Singer"
+  venue: "Communications Biology"
+  year: 2024
+  url: "https://doi.org/10.1038/s42003-023-05724-y"
+  image: "comms_bio_2023.png"
+
+- title: "The Protein organization of a red blood cell"
+  authors: "W Sae-Lee, CL McCafferty, EJ Verbeke, PC Havugimana, O Papoulas, CD McWhite, JR Houser, K Vanuytsel, GJ Murphy, K Drew, A Emili, DW Taylor, EM Marcotte"
+  venue: "Cell Reports"
+  year: 2022
+  url: "https://doi.org/10.1016/j.celrep.2022.111103"
+  image: "cell_rep_2022.jpg"
+
+- title: "Cross-seeding controls Aβ fibril populations and resulting functions"
+  authors: "MJ Lucas, HS Pan, EJ Verbeke, G Partipilo, EC Helfman, L Kann, BK Keitz, DW Taylor, LJ Webb"
+  venue: "Journal of Physical Chemistry B"
+  year: 2022
+  url: "https://pubs.acs.org/doi/full/10.1021/acs.jpcb.1c09995"
+  image: "jpcb_2022.jpeg"
+
+- title: "Structural biology in the multi-omics era"
+  authors: "CL McCafferty, EJ Verbeke, EM Marcotte, DW Taylor"
+  venue: "Journal of Chemical Information and Modeling"
+  year: 2020
+  url: "https://pubs.acs.org/doi/abs/10.1021/acs.jcim.9b01164"
+  image: "JCIM_2020_abstract.jpeg"
+
+- title: "Functionalized mesoporous silicas direct structural polymorphism of amyloid-β fibrils"
+  authors: "MJ Lucas*, H Pan*, EJ Verbeke*, LJ Webb, DW Taylor, BK Keitz"
+  venue: "Langmuir"
+  year: 2020
+  url: "https://pubs.acs.org/doi/abs/10.1021/acs.langmuir.0c00827"
+  image: "Langmuir_2020_abstract.png"
+
+- title: "Separating distinct structures of multiple macromolecular assemblies from cryo-EM projections"
+  authors: "EJ Verbeke, Y Zhou, AP Horton, AL Mallam, DW Taylor, EM Marcotte"
+  venue: "Journal of Structural Biology"
+  year: 2020
+  url: "https://doi.org/10.1016/j.jsb.2019.107416"
+  image: "JSB_2020_abstract.png"
+
+- title: "Electron microscopy snapshots of single particles from single cells"
+  authors: "X Yi*, EJ Verbeke*, Y Chang*, DJ Dickinson, DW Taylor"
+  venue: "Journal of Biological Chemistry"
+  year: 2019
+  url: "https://www.jbc.org/content/294/5/1602.short"
+  image: "JBC_2019_fig2.png"
+
+- title: "Classification of single particles from human cell extract reveals distinct structures"
+  authors: "EJ Verbeke, AL Mallam, K Drew, EM Marcotte, DW Taylor"
+  venue: "Cell Reports"
+  year: 2018
+  url: "https://doi.org/10.1016/j.celrep.2018.06.022"
+  image: "CellRep_2018_Fig1.png"
+
+- title: "Molecular determinants of tubulin’s C-terminal tail conformational ensemble"
+  authors: "KP Wall, M Pagratis, G Armstrong, JL Balsbaugh, EJ Verbeke, CG Pearson, LE Hough"
+  venue: "ACS Chemical Biology"
+  year: 2016
+  url: "https://doi.org/10.1021/acschembio.6b00507"
+  image: "ACS_2016_abstract.gif"
