@@ -17,7 +17,7 @@ Prior to joining PACM, I obtained a B.S. in Chemical and Biological Engineering 
 
 <!-- <br/> -->
 
-<img class="figure-panel" src="{{ site.baseurl }}/images/summary_figure.png" width="2342" height="804" loading="lazy" alt="Overview of my research: a mathematical toolbox (optimal transport, spectral methods, geometric methods, statistical learning, scalable algorithms) applied to biology (computational imaging, multi-omics system approaches, molecular heterogeneity)">
+{% include summary-figure.html %}
 
 
 ### Research Interests

@@ -74,6 +74,10 @@ Replace `files/Verbeke_CV.pdf` with the new PDF, keeping the same file name. The
 
 Edit [`_pages/about.md`](_pages/about.md).
 
+### Change the homepage figure
+
+The research overview on the homepage is five files in `images/`: `summary_figure_wide_light.svg`, `summary_figure_wide_dark.svg`, `summary_figure_stacked_light.svg` and `summary_figure_stacked_dark.svg` (desktop and phone layouts, in light and dark colors), plus `summary_figure.png`, the picture shown when a link to the site is shared. They are drawn by a Python script (`build_figure.py`, using matplotlib) that is kept outside this repository. To change the figure, edit and re-run that script, then replace the five files, keeping their names. The description read by screen readers is in `_includes/summary-figure.html`.
+
 ### Change the photo, tagline, or profile links
 
 Edit the `author:` section of [`_config.yml`](_config.yml). The photo is `images/profile.jpg`. A profile link (Google Scholar, ORCID, GitHub, X, LinkedIn) is shown when its value is filled in; the X handle goes in the `twitter:` setting. The same links appear in the footer of every page.

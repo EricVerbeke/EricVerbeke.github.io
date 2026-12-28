@@ -134,6 +134,47 @@ html[data-theme="dark"] {
 
 
 /*
+   Homepage research overview figure
+   ========================================================================== */
+
+/* Light and dark copies of the figure; only the one matching the theme shows.
+   The stacked (phone) layout is chosen by the <picture> element in
+   _includes/summary-figure.html. */
+.summary-figure {
+  margin: 0 0 1.5em;
+
+  picture,
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  img {
+    aspect-ratio: 300 / 104;
+
+    @include breakpoint(max-width $small) {
+      aspect-ratio: 120 / 276;
+    }
+  }
+
+  .summary-figure__dark {
+    display: none;
+  }
+}
+
+html[data-theme="dark"] .summary-figure {
+  .summary-figure__light {
+    display: none;
+  }
+
+  .summary-figure__dark {
+    display: block;
+  }
+}
+
+
+/*
    Figures in the dark theme
    ========================================================================== */
 
