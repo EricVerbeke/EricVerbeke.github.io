@@ -4505,16 +4505,6 @@ L 128.88 733.32
 z
 " clip-path="url(#p7a4fff4d3e)" style="fill: none; stroke: #2b3440; stroke-width: 2.2"/>
    </g>
-   <g id="patch_90">
-    <path d="M 216 560.52 
-Q 216 568.8 216 574.173112 
-" clip-path="url(#p7a4fff4d3e)" style="fill: none; stroke: #5f676d; stroke-width: 2.6; stroke-linecap: round"/>
-    <path d="M 218.2 569.773112 
-L 216 574.173112 
-L 213.8 569.773112 
-z
-" clip-path="url(#p7a4fff4d3e)" style="fill: #5f676d; stroke: #5f676d; stroke-width: 2.6; stroke-linecap: round"/>
-   </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 19px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #3d85c6" x="216" y="49.925156" transform="rotate(-0 216 49.925156)">Mathematical toolbox</text>
    </g>
@@ -4522,15 +4512,13 @@ z
     <text style="font-size: 14.5px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2b3440" x="115.2" y="216.241367" transform="rotate(-0 115.2 216.241367)">Optimal transport</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 14.5px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; fill: #2b3440" transform="translate(259.58957 208.828072)">Fourier &amp; spectral</text>
-    <text style="font-size: 14.5px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; fill: #2b3440" transform="translate(288.995117 223.6456)">methods</text>
+    <text style="font-size: 14.5px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2b3440" x="316.8" y="216.236836" transform="rotate(-0 316.8 216.236836)">Spectral methods</text>
    </g>
    <g id="text_4">
     <text style="font-size: 14.5px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2b3440" x="115.2" y="378.148477" transform="rotate(-0 115.2 378.148477)">Geometric methods</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 14.5px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; fill: #2b3440" transform="translate(280.943086 370.654752)">Statistics &amp;</text>
-    <text style="font-size: 14.5px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; fill: #2b3440" transform="translate(285.773398 385.472279)">clustering</text>
+    <text style="font-size: 14.5px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2b3440" x="316.8" y="378.148477" transform="rotate(-0 316.8 378.148477)">Statistical methods</text>
    </g>
    <g id="text_6">
     <text style="font-style: italic; font-size: 10.5px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5f676d" x="216.468" y="428.954414" transform="rotate(-0 216.468 428.954414)">N²</text>
