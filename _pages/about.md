@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I develop mathematical and computational methods for noisy, heterogeneous biological data, with a focus on cryogenic electron microscopy (cryo-EM) and omics data. My work uses optimal transport, geometry and statistics to align, compare and sort images and 3D structures of molecules.
+I develop mathematical and computational methods for noisy, heterogeneous biological data, with a focus on cryogenic electron microscopy (cryo-EM) and omics data. My work uses optimal transport, geometry and statistics to align, compare and sort data ranging from images and 3D structures of molecules to molecular measurements across populations of cells.
 
 I am currently a Global Science Scholar supported by the Chan Zuckerberg Biohub Network (CZ Biohub Network) and the Stellar Science Foundation [(SS-F)](https://ss-f.org/en/homepage-en/), hosted by [Dr. Nozomu Yachie](https://yachie-lab.org/?lang=EN) at The University of Osaka.
 

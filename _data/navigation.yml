@@ -1,16 +1,11 @@
-# main links links
+# Tabs in the top bar, in the order listed.
+# To hide a tab without deleting its page, put "#" in front of its two lines.
 main:
-  # - title: "Research"
-  #   url: /research/
-  
   - title: "Publications"
-    url: /publications/    
+    url: /publications/
 
   - title: "CV"
     url: /files/Verbeke_CV.pdf
-    
+
   # - title: "Portfolio"
   #   url: /portfolio/
-    
-  # - title: "CV"
-  #   url: /cv/

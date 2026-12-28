@@ -64,11 +64,11 @@ This saves the first page as `images/publications/short_name.jpg`. The PDF itsel
        url: /talks/
    ```
 
-Tabs appear in the order they are listed. To hide a tab without deleting its page, put `#` in front of its two lines. The Research (`/research/`) and Portfolio (`/portfolio/`) pages are currently hidden this way.
+Tabs appear in the order they are listed. To hide a tab without deleting its page, put `#` in front of its two lines. The Portfolio page (`/portfolio/`) is currently hidden this way.
 
 ### Update the CV
 
-Replace `files/Verbeke_CV.pdf` with the new PDF, keeping the same file name. The "CV" tab links straight to that file.
+Replace `files/Verbeke_CV.pdf` with the new PDF, keeping the same file name. The "CV" tab links straight to that file, and the old address `/cv/` redirects to it.
 
 ### Change the homepage text
 
