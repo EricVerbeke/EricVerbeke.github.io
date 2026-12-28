@@ -1,5 +1,5 @@
-/* Site scripts: light/dark theme toggle, the contact email link, and opening
-   external links in a new tab.
+/* Site scripts: light/dark theme toggle, the contact email link, opening
+   external links in a new tab, and placing the enlarged publication images.
    The theme itself is applied before first paint by the inline script in
    _includes/head.html; this file handles the toggle button and saving the
    visitor's choice. Colors for both themes are in _sass/_theme.scss. */
@@ -74,4 +74,31 @@
       a.setAttribute('rel', 'noopener');
     }
   }
+
+  /* A paper's image grows while the mouse is over it (the styles are in
+     _sass/_publications.scss). Choose the side it grows from, so the enlarged
+     image stays inside the window and below the top bar. */
+  document.addEventListener('mouseover', function (event) {
+    var box = event.target.closest ? event.target.closest('.pub-card__image') : null;
+    if (!box || (event.relatedTarget && box.contains(event.relatedTarget))) { return; }
+    var card = box.closest('.pub-card');
+    if (!card) { return; }
+    var zoom = parseFloat(window.getComputedStyle(box).getPropertyValue('--pub-zoom')) || 1;
+    var rect = card.getBoundingClientRect();
+    var height = box.offsetHeight;
+    var growX = rect.width * (zoom - 1) / 2;
+    var growY = height * (zoom - 1) / 2;
+    var margin = 8;
+    var bar = document.querySelector('.masthead');
+    var topLimit = bar ? bar.getBoundingClientRect().bottom : 0;
+    var viewWidth = document.documentElement.clientWidth;
+    var viewHeight = window.innerHeight;
+    var originX = 'center';
+    if (rect.left - growX < margin) { originX = 'left'; }
+    else if (rect.right + growX > viewWidth - margin) { originX = 'right'; }
+    var originY = 'center';
+    if (rect.top - growY < topLimit + margin) { originY = 'top'; }
+    else if (rect.top + height + growY > viewHeight - margin) { originY = 'bottom'; }
+    box.style.transformOrigin = originX + ' ' + originY;
+  });
 })();

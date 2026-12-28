@@ -7,6 +7,7 @@
 */
 
 .pub-grid {
+  --pub-zoom: 1.8; /* how much a paper's image grows when the mouse is over it */
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   grid-gap: 1.5em;
@@ -55,7 +56,6 @@
   -webkit-box-orient: vertical;
   -webkit-box-direction: normal;
           flex-direction: column;
-  overflow: hidden;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 6px;
@@ -73,8 +73,10 @@
     display: block;
     position: relative;
     padding-top: 129.4%;
+    overflow: hidden;
     background: #fff;
     border-bottom: 1px solid var(--border);
+    border-radius: 5px 5px 0 0; /* matches the card's rounded top corners */
 
     img {
       position: absolute;
@@ -169,5 +171,39 @@
     .pub-card__venue {
       font-size: 0.7em;
     }
+  }
+}
+
+
+/*
+   Enlarge a paper's image while the mouse is over it (desktop only)
+   ==========================================================================
+   The size is --pub-zoom, set on .pub-grid above. assets/js/site.js chooses
+   the corner the image grows from, so it stays inside the window.
+*/
+
+@media (hover: hover) and (min-width: 601px) {
+  .pub-card .pub-card__image {
+    -webkit-transition: -webkit-transform 0.18s ease-out;
+    transition: transform 0.18s ease-out;
+
+    &:hover {
+      -webkit-transform: scale(var(--pub-zoom));
+              transform: scale(var(--pub-zoom));
+      /* a short wait before growing, so sweeping across the grid stays calm */
+      -webkit-transition-delay: 0.15s;
+              transition-delay: 0.15s;
+      z-index: 10; /* above neighboring cards, below the top bar */
+      border-bottom-color: transparent;
+      border-radius: 3px;
+      box-shadow: 0 0 0 1px var(--border), 0 6px 22px var(--shadow);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pub-card .pub-card__image {
+    -webkit-transition: none;
+    transition: none;
   }
 }

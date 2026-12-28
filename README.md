@@ -90,6 +90,10 @@ Replace `images/favicon.svg`, `images/favicon-32.png` (32 x 32) and `images/appl
 
 All theme colors are at the top of [`_sass/_theme.scss`](_sass/_theme.scss): one block for the light theme, one for the dark theme.
 
+### Change how much a paper's image enlarges on hover
+
+On desktop, a paper's image grows while the mouse is over it. The size is the `--pub-zoom` value near the top of [`_sass/_publications.scss`](_sass/_publications.scss) (1.8 means 1.8 times; 1 turns the effect off).
+
 ### Use math on a page
 
 Add `mathjax: true` to the page's front matter (the block between the `---` lines at the top of the file).
