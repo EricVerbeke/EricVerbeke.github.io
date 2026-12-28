@@ -92,7 +92,7 @@ All theme colors are at the top of [`_sass/_theme.scss`](_sass/_theme.scss): one
 
 ### Change how much a paper's image enlarges on hover
 
-On desktop, a paper's image grows while the mouse is over it. The size is the `--pub-zoom` value near the top of [`_sass/_publications.scss`](_sass/_publications.scss) (1.8 means 1.8 times; 1 turns the effect off).
+On desktop, a paper's image grows while the mouse is over it. The size is the `--pub-zoom` value near the top of [`_sass/_publications.scss`](_sass/_publications.scss) (1.4 means 1.4 times; 1 turns the effect off).
 
 ### Use math on a page
 

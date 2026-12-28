@@ -7,7 +7,7 @@
 */
 
 .pub-grid {
-  --pub-zoom: 1.8; /* how much a paper's image grows when the mouse is over it */
+  --pub-zoom: 1.4; /* how much a paper's image grows when the mouse is over it */
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   grid-gap: 1.5em;
@@ -191,8 +191,8 @@
       -webkit-transform: scale(var(--pub-zoom));
               transform: scale(var(--pub-zoom));
       /* a short wait before growing, so sweeping across the grid stays calm */
-      -webkit-transition-delay: 0.15s;
-              transition-delay: 0.15s;
+      -webkit-transition-delay: 0.08s;
+              transition-delay: 0.08s;
       z-index: 10; /* above neighboring cards, below the top bar */
       border-bottom-color: transparent;
       border-radius: 3px;
