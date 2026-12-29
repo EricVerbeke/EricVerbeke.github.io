@@ -4560,8 +4560,8 @@ z
 " clip-path="url(#p42f3625e64)" style="fill: none; stroke: #2b3440; stroke-width: 2.2"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 19px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; fill: #3d85c6" transform="translate(30.1775 99.63048)">Mathematical</text>
-    <text style="font-weight: 700; font-size: 19px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; fill: #3d85c6" transform="translate(56.065 119.019832)">toolbox</text>
+    <text style="font-weight: 700; font-size: 19px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; fill: #3d85c6" transform="translate(21.5375 99.63048)">Mathematical</text>
+    <text style="font-weight: 700; font-size: 19px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; fill: #3d85c6" transform="translate(47.425 119.019832)">toolbox</text>
    </g>
    <g id="text_2">
     <text style="font-size: 15px; font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2b3440" x="225.72" y="174.973828" transform="rotate(-0 225.72 174.973828)">Optimal transport</text>
