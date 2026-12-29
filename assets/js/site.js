@@ -54,13 +54,17 @@
 
   /* Email links are written as <a class="email-link" data-user="name"
      data-domain="example.com">, so the address is not in the page source as
-     one string. Build the mailto: link here. */
+     one string. Build the mailto: link here, and show the real address in
+     place of the "name[at]example.com" text. */
   var emailLinks = document.querySelectorAll('a.email-link');
   for (var j = 0; j < emailLinks.length; j++) {
     var link = emailLinks[j];
     var user = link.getAttribute('data-user');
     var domain = link.getAttribute('data-domain');
-    if (user && domain) { link.setAttribute('href', 'mailto:' + user + '@' + domain); }
+    if (user && domain) {
+      link.setAttribute('href', 'mailto:' + user + '@' + domain);
+      if (link.textContent.indexOf('[at]') !== -1) { link.textContent = user + '@' + domain; }
+    }
   }
 
   /* Links to other websites open in a new tab. Links within this site,

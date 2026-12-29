@@ -55,6 +55,20 @@ html[data-theme="dark"] {
 }
 
 
+/* The tab of the page being viewed keeps the underline that other tabs show
+   on hover; in the collapsed phone menu it is shown in bold white. */
+.greedy-nav .visible-links .masthead__menu-item--current a:before {
+  -webkit-transform: scaleX(1);
+      -ms-transform: scaleX(1);
+          transform: scaleX(1);
+}
+
+.greedy-nav .hidden-links .masthead__menu-item--current a {
+  color: #fff;
+  font-weight: bold;
+}
+
+
 /*
    Theme toggle button (top bar)
    ========================================================================== */

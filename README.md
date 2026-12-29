@@ -72,7 +72,7 @@ Replace `files/Verbeke_CV.pdf` with the new PDF, keeping the same file name. The
 
 ### Change the homepage text
 
-Edit [`_pages/about.md`](_pages/about.md).
+Edit [`_pages/about.md`](_pages/about.md). A line starting with `## ` makes a section heading. The title shown in the browser tab and in search results is the site title plus the tagline, both set in [`_config.yml`](_config.yml), as is the short `description` used in search results and link previews.
 
 ### Change the homepage figure
 
@@ -108,7 +108,7 @@ Add `mathjax: true` to the page's front matter (the block between the `---` line
 | `_pages/` | One file per page |
 | `images/`, `files/`, `media/` | Images, downloadable files, animations |
 | `_includes/`, `_layouts/` | HTML templates |
-| `_sass/`, `assets/` | Styles, scripts, fonts |
+| `_sass/`, `assets/` | Styles and scripts |
 | `scripts/` | Helper scripts (not published) |
 
 ## Preview locally

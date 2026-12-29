@@ -22,6 +22,13 @@
   }
 }
 
+/* Small note above the grid explaining the asterisks in author lists */
+.pub-note {
+  margin: -0.5em 0 0;
+  color: var(--text-muted);
+  font-size: $type-size-6;
+}
+
 /* Year heading: a full-width row of the grid */
 .pub-grid .pub-grid__year {
   grid-column: 1 / -1;

@@ -62,7 +62,7 @@
   url: "https://doi.org/10.1038/s42003-023-05724-y"
   image: "publications/commsbio_2024.jpg"
 
-- title: "The Protein organization of a red blood cell"
+- title: "The protein organization of a red blood cell"
   authors: "W Sae-Lee, CL McCafferty, EJ Verbeke, PC Havugimana, O Papoulas, CD McWhite, JR Houser, K Vanuytsel, GJ Murphy, K Drew, A Emili, DW Taylor, EM Marcotte"
   venue: "Cell Reports"
   year: 2022
@@ -73,21 +73,21 @@
   authors: "MJ Lucas, HS Pan, EJ Verbeke, G Partipilo, EC Helfman, L Kann, BK Keitz, DW Taylor, LJ Webb"
   venue: "Journal of Physical Chemistry B"
   year: 2022
-  url: "https://pubs.acs.org/doi/full/10.1021/acs.jpcb.1c09995"
+  url: "https://doi.org/10.1021/acs.jpcb.1c09995"
   image: "publications/jpcb_2022.jpg"
 
 - title: "Structural biology in the multi-omics era"
   authors: "CL McCafferty, EJ Verbeke, EM Marcotte, DW Taylor"
   venue: "Journal of Chemical Information and Modeling"
   year: 2020
-  url: "https://pubs.acs.org/doi/abs/10.1021/acs.jcim.9b01164"
+  url: "https://doi.org/10.1021/acs.jcim.9b01164"
   image: "publications/jcim_2020.jpg"
 
 - title: "Functionalized mesoporous silicas direct structural polymorphism of amyloid-β fibrils"
   authors: "MJ Lucas*, H Pan*, EJ Verbeke*, LJ Webb, DW Taylor, BK Keitz"
   venue: "Langmuir"
   year: 2020
-  url: "https://pubs.acs.org/doi/abs/10.1021/acs.langmuir.0c00827"
+  url: "https://doi.org/10.1021/acs.langmuir.0c00827"
   image: "publications/langmuir_2020.jpg"
 
 - title: "Separating distinct structures of multiple macromolecular assemblies from cryo-EM projections"
@@ -101,7 +101,7 @@
   authors: "X Yi*, EJ Verbeke*, Y Chang*, DJ Dickinson, DW Taylor"
   venue: "Journal of Biological Chemistry"
   year: 2019
-  url: "https://www.jbc.org/content/294/5/1602.short"
+  url: "https://doi.org/10.1074/jbc.RA118.006686"
   image: "publications/jbc_2019.jpg"
 
 - title: "Classification of single particles from human cell extract reveals distinct structures"

@@ -8,7 +8,7 @@ title                    : "Eric Verbeke"
 title_separator          : "-"
 name                     : "Eric Verbeke"
 # Shown in search results and in link previews.
-description              : "Eric Verbeke is a researcher in applied mathematics, working on the mathematics of data science and signal processing with applications to cryo-EM and systems biology."
+description              : "Eric Verbeke develops mathematical and computational methods for noisy, heterogeneous biological data, with a focus on cryo-EM and omics data."
 url                      : https://EricVerbeke.github.io
 baseurl                  : ""
 repository               : "EricVerbeke/EricVerbeke.github.io"

@@ -4,7 +4,10 @@ title: "Publications"
 permalink: /publications/
 ---
 
-Link to my [Google Scholar](https://scholar.google.com/citations?user=0jB6ICsAAAAJ&hl=en) page
+A complete list is on [Google Scholar](https://scholar.google.com/citations?user=0jB6ICsAAAAJ&hl=en).
+
+\* equal contribution
+{: .pub-note}
 
 {% assign pubs_by_year = site.data.publications | group_by: "year" %}
 <div class="pub-grid">
