@@ -7,13 +7,16 @@
   repository (see README.md).
 {% endcomment %}
 {% capture figure_alt %}Overview of my research in two rows. Mathematical toolbox: optimal transport, spectral methods, geometric methods, statistical methods, and scalable algorithms. Biological interests: cryo-EM imaging, structural variability, protein interaction networks, and cells and multi-omics.{% endcapture %}
+{% comment %} The build time is added to each file address, so browsers fetch the
+  new files after every update instead of showing a saved copy. {% endcomment %}
+{% assign asset_version = site.time | date: "%Y%m%d%H%M%S" %}
 <div class="summary-figure">
   <picture class="summary-figure__light">
-    <source media="(max-width: 600px)" srcset="{{ site.baseurl }}/images/summary_figure_stacked_light.svg">
-    <img src="{{ site.baseurl }}/images/summary_figure_wide_light.svg" alt="{{ figure_alt }}" loading="lazy">
+    <source media="(max-width: 600px)" srcset="{{ site.baseurl }}/images/summary_figure_stacked_light.svg?v={{ asset_version }}">
+    <img src="{{ site.baseurl }}/images/summary_figure_wide_light.svg?v={{ asset_version }}" alt="{{ figure_alt }}" loading="lazy">
   </picture>
   <picture class="summary-figure__dark">
-    <source media="(max-width: 600px)" srcset="{{ site.baseurl }}/images/summary_figure_stacked_dark.svg">
-    <img src="{{ site.baseurl }}/images/summary_figure_wide_dark.svg" alt="{{ figure_alt }}" loading="lazy">
+    <source media="(max-width: 600px)" srcset="{{ site.baseurl }}/images/summary_figure_stacked_dark.svg?v={{ asset_version }}">
+    <img src="{{ site.baseurl }}/images/summary_figure_wide_dark.svg?v={{ asset_version }}" alt="{{ figure_alt }}" loading="lazy">
   </picture>
 </div>
