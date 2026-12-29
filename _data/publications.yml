@@ -61,6 +61,7 @@
   image: "publications/bioim_2024_moments.jpg"
 
 - title: "Self Fourier shell correlation: properties and application to cryo-ET"
+  selected: true
   authors: "EJ Verbeke, M Gilles, T Bendory, A Singer"
   venue: "Communications Biology"
   year: 2024
