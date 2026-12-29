@@ -4463,11 +4463,11 @@ z
    </g>
    <g id="patch_82">
     <path d="M 83.7504 131.2128 
-Q 114.47424 122.32224 131.760947 145.980649 
+Q 119.79648 122.20128 139.099102 150.762427 
 " clip-path="url(#p2f1c646cc4)" style="fill: none; stroke: #2b3440; stroke-width: 2.4; stroke-linecap: round"/>
-    <path d="M 130.941419 141.130044 
-L 131.760947 145.980649 
-L 127.388746 143.725908 
+    <path d="M 138.458092 145.885019 
+L 139.099102 150.762427 
+L 134.812569 148.34879 
 z
 " clip-path="url(#p2f1c646cc4)" style="fill: #2b3440; stroke: #2b3440; stroke-width: 2.4; stroke-linecap: round"/>
    </g>
