@@ -23,7 +23,7 @@ All of the edits below can be made in GitHub's web editor or in a local copy.
    "EJ Verbeke" is bolded automatically. `year` can be left empty; the paper is then listed under "In press".
 3. Add the image named in `image:` to the `images/` folder (see next section).
 
-Papers are grouped under year headings. To feature a paper on the homepage under "Selected Publications", add the line `selected: true` to its entry; selected papers appear in file order, and three or four fill the row best.
+Papers are grouped under year headings. To feature a paper on the homepage under "Selected Publications", add the line `selected: true` to its entry; selected papers appear in file order, four to a row on desktop.
 
 To add link buttons to a paper's card, add any of these optional lines to its entry:
 
