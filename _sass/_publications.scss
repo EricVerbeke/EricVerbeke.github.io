@@ -42,13 +42,14 @@
   }
 }
 
-/* Homepage row of recent papers: four across on desktop, two by two below */
-.pub-grid--recent {
+/* Homepage row of selected papers: the cards share the row's full width on
+   desktop (three or four fit), and sit two per row on phones */
+.pub-grid--selected {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-top: 1em;
 
-  @include breakpoint($large) {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+  @include breakpoint($small) {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   }
 }
 

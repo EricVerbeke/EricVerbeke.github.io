@@ -1,0 +1,9 @@
+{% comment %}
+  The papers marked "selected: true" in _data/publications.yml, as a row of
+  cards in file order, with a link to the full list. Used on the homepage.
+{% endcomment %}
+{% assign selected_pubs = site.data.publications | where: "selected", true %}
+<div class="pub-grid pub-grid--selected">
+{% for pub in selected_pubs %}{% include publication-card.html pub=pub %}{% endfor %}
+</div>
+<p class="pub-grid__more"><a href="{{ site.baseurl }}/publications/">All publications</a></p>

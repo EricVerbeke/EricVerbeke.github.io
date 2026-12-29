@@ -15,8 +15,11 @@
 #   preprint: "https://..."   link to the arXiv or bioRxiv version
 #   code: "https://..."       link to the code repository
 #
-# Papers are grouped under year headings on the Publications page, and the
-# first four entries also appear on the homepage as "Recent Publications".
+# To feature a paper on the homepage under "Selected Publications", add
+#   selected: true
+# to its entry (no quotes). Selected papers appear in the order of this file.
+#
+# Papers are grouped under year headings on the Publications page.
 #
 # Keep the quotes around each value.
 
@@ -28,6 +31,7 @@
   image: "publications/biorxiv_2026.jpg"
 
 - title: "Fast rigid rotational alignment of voxelized 3-D density maps in sliced Wasserstein distance"
+  selected: true
   authors: "O Mickelin, Y Shi, A Singer, EJ Verbeke"
   venue: "arXiv"
   year: 2026
@@ -35,6 +39,7 @@
   image: "publications/arxiv_2026.jpg"
 
 - title: "Fast rigid alignment of heterogeneous images in sliced Wasserstein distance"
+  selected: true
   authors: "Y Shi, A Singer, EJ Verbeke"
   venue: "SIAM Journal on Imaging Sciences"
   year: 2026
@@ -63,6 +68,7 @@
   image: "publications/commsbio_2024.jpg"
 
 - title: "The protein organization of a red blood cell"
+  selected: true
   authors: "W Sae-Lee, CL McCafferty, EJ Verbeke, PC Havugimana, O Papoulas, CD McWhite, JR Houser, K Vanuytsel, GJ Murphy, K Drew, A Emili, DW Taylor, EM Marcotte"
   venue: "Cell Reports"
   year: 2022

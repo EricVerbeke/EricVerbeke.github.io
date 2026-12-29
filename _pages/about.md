@@ -17,9 +17,9 @@ Previously I was a DataX Postdoctoral Research Associate in the Program for Appl
 
 I received a PhD in Biochemistry from the University of Texas at Austin, advised by [Dr. Edward Marcotte](http://www.marcottelab.org/index.php/Main_Page) and [Dr. David Taylor](https://davidtaylorlab.com/), and a B.S. in Chemical and Biological Engineering from the University of Colorado at Boulder. During my PhD I combined electron microscopy with mass spectrometry to determine multiple protein structures directly from cell extract, and developed an algorithm for separating mixtures of structures in cryo-EM data.
 
-## Recent Publications
+## Selected Publications
 
-{% include recent-publications.html %}
+{% include selected-publications.html %}
 
 ## Contact
 

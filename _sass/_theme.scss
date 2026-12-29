@@ -165,7 +165,7 @@ html[data-theme="dark"] {
   }
 
   img {
-    aspect-ratio: 300 / 104;
+    aspect-ratio: 260 / 104;
 
     @include breakpoint(max-width $small) {
       aspect-ratio: 120 / 276;

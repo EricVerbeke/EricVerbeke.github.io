@@ -23,7 +23,7 @@ All of the edits below can be made in GitHub's web editor or in a local copy.
    "EJ Verbeke" is bolded automatically. `year` can be left empty; the paper is then listed under "In press".
 3. Add the image named in `image:` to the `images/` folder (see next section).
 
-Papers are grouped under year headings, and the first four entries in the file also appear on the homepage under "Recent Publications".
+Papers are grouped under year headings. To feature a paper on the homepage under "Selected Publications", add the line `selected: true` to its entry; selected papers appear in file order, and three or four fill the row best.
 
 To add link buttons to a paper's card, add any of these optional lines to its entry:
 
@@ -72,7 +72,7 @@ Replace `files/Verbeke_CV.pdf` with the new PDF, keeping the same file name. The
 
 ### Change the homepage text
 
-Edit [`_pages/about.md`](_pages/about.md). A line starting with `## ` makes a section heading. The title shown in the browser tab and in search results is the site title plus the tagline, both set in [`_config.yml`](_config.yml), as is the short `description` used in search results and link previews.
+Edit [`_pages/about.md`](_pages/about.md). A line starting with `## ` makes a section heading. The short `description` used in search results and link previews is set in [`_config.yml`](_config.yml).
 
 ### Change the homepage figure
 
